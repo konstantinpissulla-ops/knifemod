@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "knifemod",
+  "version": "${version}",
+  "name": "Knife Mod",
+  "description": "Verwandle Schwerter in CS:GO-Messer (Butterfly, Karambit) ueber ein Menue (Taste K).",
+  "authors": ["Du"],
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.knifemod.KnifeMod"],
+    "client": ["de.knifemod.client.KnifeModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

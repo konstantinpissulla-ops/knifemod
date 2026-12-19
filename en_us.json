@@ -1,0 +1,10 @@
+{
+  "key.knifemod.menu": "Open knife menu",
+  "key.category.knifemod.main": "Knife Mod",
+  "knifemod.menu.title": "Knife Menu",
+  "knifemod.menu.hint": "Hold a sword in your main hand",
+  "knifemod.knife.butterfly": "Butterfly Knife",
+  "knifemod.knife.karambit": "Karambit",
+  "knifemod.knife.default": "Back to normal sword",
+  "knifemod.need_sword": "Hold a wooden, stone, iron, diamond or netherite sword!"
+}

@@ -1,0 +1,10 @@
+{
+  "key.knifemod.menu": "Messer-Menü öffnen",
+  "key.category.knifemod.main": "Knife Mod",
+  "knifemod.menu.title": "Messer-Menü",
+  "knifemod.menu.hint": "Halte ein Schwert in der Haupthand",
+  "knifemod.knife.butterfly": "Butterfly-Messer",
+  "knifemod.knife.karambit": "Karambit",
+  "knifemod.knife.default": "Zurück zum normalen Schwert",
+  "knifemod.need_sword": "Halte ein Holz-, Stein-, Eisen-, Diamant- oder Netherite-Schwert!"
+}
